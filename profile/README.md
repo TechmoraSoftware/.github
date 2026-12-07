@@ -8,19 +8,31 @@ We develop innovative, scalable and secure technology solutions tailored to busi
 
 ## Our Areas of Expertise
 
-- **Custom Software Development** — Tailor-made software solutions designed to meet specific business requirements.
-- **Core Banking** — Modern banking and financial technology solutions.
-- **Cybersecurity** — Digital security, vulnerability assessment and threat detection.
-- **Artificial Intelligence** — AI-powered solutions, intelligent automation and autonomous agents.
-- **Internet of Things (IoT)** — Connected devices, smart systems and data-driven solutions.
-- **Game Development** — Creative and engaging digital gaming experiences.
-- **Digital Investments** — Development and investment in innovative technology products.
+- **Custom Software Development**
+- **Core Banking**
+- **Cybersecurity**
+- **Artificial Intelligence**
+- **Internet of Things (IoT)**
+- **Game Development**
+- **Digital Investments**
 
 ## Products & Innovation
 
-We build proprietary software products and develop technology solutions across multiple industries, with a focus on innovation, scalability and security.
+We develop proprietary software products and technology solutions across multiple industries, with a focus on innovation, scalability and security.
 
-Our portfolio includes mobile games published on the Apple App Store, enterprise software solutions and emerging technology projects.
+## Published Games
+
+Our mobile games are available on the Apple App Store.
+
+### Yerleştir: Mantık Bulmacası
+Logic & Puzzle Game
+
+[Download on the App Store](https://apps.apple.com/tr/app/id6842632734)
+
+### Sınır Hattı: Uzay Arcade
+Space & Arcade Game
+
+[Download on the App Store](https://apps.apple.com/tr/app/id6833582512)
 
 ## Our Vision
 
@@ -28,9 +40,9 @@ To create sustainable value through technology, transform innovative ideas into 
 
 ## Connect with Us
 
-- Website: [techmorainvest.com](https://techmorainvest.com)
-- Email: [info@techmorainvest.com](mailto:info@techmorainvest.com)
-- Location: Entertech Istanbul Technopark, Istanbul, Türkiye
+- **Website:** [techmorainvest.com](https://techmorainvest.com)
+- **Email:** [info@techmorainvest.com](mailto:info@techmorainvest.com)
+- **Location:** Entertech Istanbul Technopark, Istanbul, Türkiye
 
 ---
 
